@@ -1,0 +1,327 @@
+body {
+  align-items: center;
+  align-content: center;
+  font-family: "Pixelify Sans", sans-serif;
+  color: rgb(43, 65, 78);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+}
+
+button {
+  background-color: rgb(182, 212, 230);
+  color: rgb(43, 65, 78);
+  font-family: "Pixelify Sans", sans-serif;
+  border: none;
+  padding: 10px;
+}
+
+button:hover {
+  transition: 0.2s;
+  background-color: rgb(126, 163, 184);
+  color: white;
+}
+
+#shop {
+  position: fixed;
+  display: flex;
+  flex-wrap: wrap;
+  width: 1300px;
+  min-width: 90vw;
+  min-height: 90vh;
+  height: 80vh;
+  background-color: rgb(221, 236, 248);
+  z-index: 1;
+}
+
+#shopbtn1,
+#shopbtn2,
+#shopbtn3 {
+  position: relative;
+  text-align: center;
+  line-height: 25vh;
+  color: aliceblue;
+  height: 33.333333%;
+  width: 100%;
+  min-width: fit-content;
+  z-index: inherit;
+}
+
+#shopbtn1:hover,
+#shopbtn2:hover,
+#shopbtn3:hover {
+  background-color: rgb(82, 124, 148);
+}
+
+#shopbtn_container {
+  position: relative;
+  background-color: rgb(121, 163, 187);
+  /* width: 15%; */
+  flex-shrink: 0;
+  flex-basis: 15%;
+  height: 93%;
+  min-width: fit-content;
+  z-index: inherit;
+}
+
+#shopItems_container {
+  position: relative;
+  justify-content: center;
+  display: flex;
+  width: 85%;
+  flex-shrink: 0;
+  flex-wrap: wrap;
+  height: 93%;
+  z-index: inherit;
+  overflow-y: auto; /* Enable vertical scrolling */
+  overflow-x: hidden;
+}
+
+.item {
+  position: relative;
+  background-color: rgb(128, 170, 194);
+  padding: 10px;
+  width: 217px;
+  margin: 2.5%;
+  height: 310px;
+  align-items: center;
+  text-align: center;
+}
+
+.item:hover {
+  background-color: rgb(82, 124, 148);
+}
+
+#shopTop {
+  position: relative;
+  flex-basis: 100%;
+  width: 65vw;
+  height: 7%;
+  background-color: rgb(201, 223, 238);
+  z-index: inherit;
+}
+
+#shopSymbol1,
+#shopSymbol2,
+#shopSymbol3,
+#shopSymbol4,
+#shopSymbol5,
+#shopSymbol6 {
+  position: relative;
+  font-family: "Pixelify Sans", sans-serif;
+  vertical-align: top;
+  width: 5%;
+  background-color: rgb(201, 223, 238);
+  height: 100%;
+  border: none;
+  cursor: pointer;
+  color: rgb(82, 124, 148);
+  z-index: inherit;
+}
+
+#shopSymbol2,
+#shopSymbol3,
+#shopSymbol4 {
+  float: right;
+}
+
+#shopInput {
+  position: relative;
+  box-sizing: border-box;
+  font-family: "Pixelify Sans", sans-serif;
+  height: 100%;
+  vertical-align: top;
+  border: none;
+  background-color: rgb(201, 223, 238);
+  color: rgb(73, 111, 133);
+  margin-left: 5%;
+  z-index: inherit;
+}
+
+#shopInput::placeholder {
+  color: rgb(73, 111, 133);
+}
+
+#shopSymbol1:hover,
+#shopSymbol2:hover,
+#shopSymbol3:hover,
+#shopSymbol4:hover,
+#shopSymbol5:hover,
+#shopSymbol6:hover {
+  background-color: aliceblue;
+}
+
+.price {
+  font-family: "VT323", monospace;
+  font-size: 20px;
+  position: absolute;
+  top: 15%;
+  background-color: rgb(165, 213, 231);
+  width: fit-content;
+  padding: 2px 4px 2px 4px;
+}
+
+.itemimg {
+  display: flex;
+  background-color: aliceblue;
+  width: 80%;
+  height: 55%;
+  margin-left: 10%;
+  margin-top: 10%;
+  overflow: hidden;
+  align-content: center;
+  justify-content: center;
+}
+
+.itembtn {
+  position: relative;
+  margin-top: 10px;
+  font-family: "Pixelify Sans", sans-serif;
+  background-color: aliceblue;
+  font-size: 17px;
+  border: none;
+  width: 95%;
+  min-height: fit-content;
+  height: 55px;
+}
+
+.addbtn {
+  position: relative;
+  margin-top: 8px;
+  font-family: "Pixelify Sans", sans-serif;
+  background-color: aliceblue;
+  font-size: 17px;
+  border: none;
+  width: 95%;
+}
+
+.addbtn:hover,
+.itembtn:hover {
+  background-color: rgb(170, 196, 209);
+}
+
+.stock {
+  position: absolute;
+  margin-top: 13%;
+  z-index: 2;
+  top: -10px;
+  background-color: rgb(165, 213, 231);
+  padding: 0px 5px 0px 5px;
+}
+
+.amount {
+  font-family: "VT323", monospace;
+  font-size: 20px;
+}
+
+#descBackground {
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  display: none;
+  position: relative;
+  align-content: center;
+  text-align: center;
+  flex-wrap: nowrap;
+  width: 100%;
+  height: 100%;
+  min-height: 100vh;
+  background-color: rgba(66, 129, 184, 0.5);
+  z-index: 15;
+}
+
+#descText {
+  position: relative;
+  border-radius: 10px;
+  background-color: aliceblue;
+  width: 550px;
+  height: 350px;
+}
+
+#descImg {
+  position: relative;
+  max-width: 320px;
+  max-height: 45vh;
+  border: 3px solid white;
+  border-radius: 10px;
+}
+
+#descimgDiv {
+  position: relative;
+  align-content: center;
+  width: 400px;
+  height: 400px;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+#itemName {
+  font-family: "VT323", monospace;
+  font-size: 50px;
+  padding: 30px 50px 0px 50px;
+}
+
+#itemDesc {
+  font-family: "VT323", monospace;
+  font-size: 25px;
+  padding: 30px 50px 0px 50px;
+}
+
+#cartBackground {
+  background-color: rgb(147, 179, 206);
+  display: none;
+  justify-content: center;
+  width: 100vw;
+  height: 100vh;
+  gap: 20px;
+}
+
+#shipping,
+#orderSummary {
+  position: relative;
+
+  padding: 0px 50px 30px 50px;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  width: 500px;
+  background-color: aliceblue;
+}
+
+#shipping input {
+  width: 95%;
+}
+
+#cartBackground div p {
+  width: 100%;
+}
+
+#cartTable {
+  font-family: "VT323", monospace;
+  position: relative;
+  left: -15px;
+  width: 100%;
+}
+
+#cartTable td {
+  font-size: 19px;
+  text-align: center;
+  padding-bottom: 10px;
+}
+
+#cartTable th {
+  font-size: 22px;
+  padding: 20px;
+}
+
+#cartSubtotal,
+#shippingCost,
+#orderTotal {
+  font-family: "VT323", monospace;
+}
+#cartSubtotal,
+#shippingCost {
+  font-size: 20px;
+}

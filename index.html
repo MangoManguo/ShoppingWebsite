@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <title>Pixel Mania Webstore</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=VT323&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" type="text/css" media="screen" href="style.css" />
+    <script defer src="variables.js"></script>
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+    <div id="cartBackground">
+      <div id="shipping">
+        <h2 class="cartHeading" id="shippingAddress">SHIPPING ADDRESS</h2>
+        <p>Email Address *</p>
+        <input id="emailInput" />
+        <p>First Name *</p>
+        <input id="firstInput" />
+        <p>Last Name *</p>
+        <input id="lastInput" />
+        <p>Street Address *</p>
+        <input id="addressInput" />
+        <p>Country *</p>
+        <input id="countryInput" />
+        <p>city *</p>
+        <input id="cityInput" />
+        <p>Zip/Postal Code *</p>
+        <input id="zipInput" />
+        <p>State/Province *</p>
+        <input id="stateInput" />
+        <p>Phone Number *</p>
+        <input id="phoneNum" />
+      </div>
+      <div id="orderSummary">
+        <h2 class="cartHeading">ORDER SUMMARY</h2>
+        <p><span id="cartAmount"></span> items in cart</p>
+        <hr />
+        <div>
+          <div id="cartItems_container"></div>
+          <table id="cartTable">
+            <tr>
+              <th>PRODUCT NAME</th>
+              <th>QTY</th>
+              <th>SUBTOTAL</th>
+            </tr>
+            <tbody id="cartBody"></tbody>
+          </table>
+
+          <hr />
+          <div>
+            <p>Cart Subtotal: $<span id="cartSubtotal">0</span></p>
+            <p>Shipping: <span id="shippingCost">$5.00</span></p>
+          </div>
+          <div>
+            <h2>ORDER TOTAL: $<span id="orderTotal"></span></h2>
+          </div>
+        </div>
+        <button id="backbtn">Back to Shop</button>
+      </div>
+    </div>
+
+    <div id="descBackground">
+      <div id="descimgDiv">
+        <img src="imgs/placeholder.png" alt="placeholder" id="descImg" />
+      </div>
+      <div id="descText">
+        <h1 id="itemName">item name</h1>
+        <p id="itemDesc">item desc</p>
+      </div>
+    </div>
+    <div id="shop">
+      <div id="shopTop">
+        <button id="shopSymbol5">⭮</button><button id="shopSymbol1">🏠︎</button>
+
+        <input id="shopInput" placeholder="Search..." /><button
+          id="shopSymbol6"
+        >
+          Cart</button
+        ><button id="shopSymbol2">x</button><button id="shopSymbol3">❐</button
+        ><button id="shopSymbol4">−</button>
+      </div>
+      <div id="shopbtn_container">
+        <div id="shopbtn1">stickers</div>
+        <div id="shopbtn2">hoodies</div>
+        <div id="shopbtn3">stationary</div>
+      </div>
+      <div id="shopItems_container"></div>
+    </div>
+  </body>
+</html>
